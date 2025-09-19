@@ -1,0 +1,143 @@
+{
+  "O001": {
+    "customer_id": "C001",
+    "items": [
+      {
+        "product_id": "P001",
+        "quantity": 1,
+        "price": 750000.0
+      }
+    ],
+    "total": 750000.0,
+    "status": "Đã hủy",
+    "created_at": "2025-06-12 16:52:35.468273",
+    "created_by": "quanly1",
+    "updated_at": "2025-06-12 17:01:01.986585",
+    "updated_by": "nhanvien1"
+  },
+  "O002": {
+    "customer_id": "C001",
+    "items": [
+      {
+        "product_id": "P001",
+        "quantity": 2,
+        "price": 750000.0
+      }
+    ],
+    "total": 1500000.0,
+    "status": "Đã giao hàng",
+    "created_at": "2025-06-12 17:00:46.899104",
+    "created_by": "nhanvien1",
+    "updated_at": "2025-06-12 18:25:36.941519",
+    "updated_by": "root"
+  },
+  "O003": {
+    "customer_id": "C002",
+    "items": [
+      {
+        "product_id": "P001",
+        "quantity": 3,
+        "price": 750000.0
+      }
+    ],
+    "total": 2250000.0,
+    "status": "Đã xác nhận",
+    "created_at": "2025-06-12 19:14:47.097019",
+    "created_by": "root",
+    "updated_at": "2025-06-12 19:15:00.869225",
+    "updated_by": "root"
+  },
+  "O004": {
+    "customer_id": "C001",
+    "items": [
+      {
+        "product_id": "P001",
+        "quantity": 1,
+        "price": 750000.0
+      }
+    ],
+    "total": 750000.0,
+    "status": "Giao hàng thất bại",
+    "created_at": "2025-06-12 19:17:18.657986",
+    "created_by": "root",
+    "updated_at": "2025-06-12 19:17:50.350640",
+    "updated_by": "root"
+  },
+  "O005": {
+    "customer_id": "C002",
+    "items": [
+      {
+        "product_id": "P001",
+        "quantity": 2,
+        "price": 750000.0
+      }
+    ],
+    "total": 1500000.0,
+    "status": "Đã giao hàng",
+    "created_at": "2025-06-12 19:18:17.813133",
+    "created_by": "root",
+    "updated_at": "2025-06-12 19:18:41.749487",
+    "updated_by": "root"
+  },
+  "O006": {
+    "customer_id": "C002",
+    "items": [
+      {
+        "product_id": "P004",
+        "quantity": 1,
+        "price": 980000.0
+      },
+      {
+        "product_id": "P002",
+        "quantity": 1,
+        "price": 4500000.0
+      }
+    ],
+    "total": 5480000.0,
+    "status": "Đã giao hàng",
+    "created_at": "2025-06-13 09:25:05.063210",
+    "created_by": "khach",
+    "updated_at": "2025-06-13 09:29:15.199326",
+    "updated_by": "root"
+  },
+  "O007": {
+    "customer_id": "C002",
+    "items": [
+      {
+        "product_id": "P001",
+        "quantity": 1,
+        "price": 750000.0
+      }
+    ],
+    "total": 750000.0,
+    "status": "Đã hủy",
+    "created_at": "2025-06-13 09:43:34.131362",
+    "created_by": "khach",
+    "updated_at": "2025-06-14 12:16:09.684332",
+    "updated_by": "khach"
+  },
+  "O008": {
+    "customer_id": "C002",
+    "items": [
+      {
+        "product_id": "P001",
+        "quantity": 1,
+        "price": 750000.0
+      },
+      {
+        "product_id": "P003",
+        "quantity": 1,
+        "price": 680000.0
+      },
+      {
+        "product_id": "P004",
+        "quantity": 1,
+        "price": 980000.0
+      }
+    ],
+    "total": 2410000.0,
+    "status": "Chờ xử lý",
+    "created_at": "2025-06-14 19:40:12.588165",
+    "created_by": "khach"
+  }
+}

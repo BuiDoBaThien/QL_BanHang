@@ -1,0 +1,42 @@
+{
+  "285f6e6c-f2b6-4f91-a482-1112d669d647": {
+    "id": "285f6e6c-f2b6-4f91-a482-1112d669d647",
+    "name": "Keyboar Aula F75",
+    "price": 750000.0,
+    "quantity": 43,
+    "description": "",
+    "image": null,
+    "created_at": "2025-06-11 08:53:36.587816",
+    "created_by": "admin",
+    "deleted_at": "2025-06-12 15:43:56.803868",
+    "deleted_by": "system"
+  },
+  "9a82069b-7140-4fab-869a-b73769f21378": {
+    "id": "9a82069b-7140-4fab-869a-b73769f21378",
+    "name": "Keyboard AJAZZ APK846",
+    "price": 6500000.0,
+    "quantity": 6,
+    "description": "",
+    "image": "images/products/9a82069b-7140-4fab-869a-b73769f21378.jpg",
+    "created_at": "2025-06-11 02:45:10.924136",
+    "created_by": "admin",
+    "updated_at": "2025-06-11 02:45:59.235124",
+    "updated_by": "admin",
+    "deleted_at": "2025-06-12 16:01:00.051146",
+    "deleted_by": "system"
+  },
+  "P002": {
+    "id": "P002",
+    "name": "da",
+    "price": 23.0,
+    "quantity": 12,
+    "description": "",
+    "image": null,
+    "created_at": "2025-06-12 17:00:08.103319",
+    "created_by": "nhanvien1",
+    "updated_at": "2025-06-12 17:00:17.166352",
+    "updated_by": "nhanvien1",
+    "deleted_at": "2025-06-12 17:02:08.311470",
+    "deleted_by": "system"
+  }
+}

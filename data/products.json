@@ -1,0 +1,44 @@
+{
+  "P001": {
+    "id": "P001",
+    "name": "Keyboard Aula F75 Pro",
+    "price": 750000.0,
+    "quantity": 70,
+    "description": "Tripper Mode",
+    "image": "images/products/P001.jpg",
+    "created_at": "2025-06-12 15:46:36.875540",
+    "created_by": "root",
+    "deleted_at": "2025-06-12 15:47:46.681252",
+    "deleted_by": "system"
+  },
+  "P002": {
+    "id": "P002",
+    "name": "Ajazz AKP846",
+    "price": 4500000.0,
+    "quantity": 25,
+    "description": "Tripper mode",
+    "image": "images/products/P002.jpg",
+    "created_at": "2025-06-12 20:50:10.584038",
+    "created_by": "root"
+  },
+  "P003": {
+    "id": "P003",
+    "name": "Chuột DareU EM901X ",
+    "price": 680000.0,
+    "quantity": 64,
+    "description": "RGP Superlight Wireless \nPink",
+    "image": "images/products/P003.jpg",
+    "created_at": "2025-06-12 21:49:46.057159",
+    "created_by": "root"
+  },
+  "P004": {
+    "id": "P004",
+    "name": "Keycap Natra 2",
+    "price": 980000.0,
+    "quantity": 14,
+    "description": "(Sắp hết hàng)\nCollab: Nazha 2\nChất liệu:PBT",
+    "image": "images/products/P004.jpg",
+    "created_at": "2025-06-12 21:51:29.457089",
+    "created_by": "root"
+  }
+}
