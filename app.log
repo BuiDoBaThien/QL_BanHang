@@ -1,0 +1,464 @@
+2025-06-12 13:07:39 - ERROR - Lỗi khi đăng nhập: 'CustomerUI' object has no attribute 'cart_frame'
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 152, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 234, in setup_main_ui
+    self.customer_ui = CustomerUI(self.notebook, self.auth_manager)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\customer_ui.py", line 18, in __init__
+    self.setup_ui()
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\customer_ui.py", line 30, in setup_ui
+    self.setup_cart_ui(cart_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\customer_ui.py", line 218, in setup_cart_ui
+    control_frame = ttk.Frame(self.cart_frame)
+                              ^^^^^^^^^^^^^^^
+AttributeError: 'CustomerUI' object has no attribute 'cart_frame'
+2025-06-12 13:16:27 - ERROR - Lỗi khi đăng nhập: bad window path name ".!frame2.!notebook"
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 152, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 288, in setup_main_ui
+    self.notebook.bind("<<NotebookTabChanged>>", self.on_tab_change)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 1451, in bind
+    return self._bind(('bind', self._w), sequence, func, add)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 1405, in _bind
+    self.tk.call(what + (sequence, cmd))
+_tkinter.TclError: bad window path name ".!frame2.!notebook"
+2025-06-12 13:20:36 - ERROR - Lỗi khi đăng nhập: bad window path name ".!frame2.!notebook"
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 152, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 288, in setup_main_ui
+    self.notebook.bind("<<NotebookTabChanged>>", self.on_tab_change)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 1451, in bind
+    return self._bind(('bind', self._w), sequence, func, add)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 1405, in _bind
+    self.tk.call(what + (sequence, cmd))
+_tkinter.TclError: bad window path name ".!frame2.!notebook"
+2025-06-12 13:26:01 - ERROR - Lỗi khi đăng nhập: bad window path name ".!frame2.!notebook"
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 152, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 288, in setup_main_ui
+    self.notebook.bind("<<NotebookTabChanged>>", self.on_tab_change)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 1451, in bind
+    return self._bind(('bind', self._w), sequence, func, add)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 1405, in _bind
+    self.tk.call(what + (sequence, cmd))
+_tkinter.TclError: bad window path name ".!frame2.!notebook"
+2025-06-12 13:31:34 - ERROR - Lỗi khi đăng nhập: bad window path name ".!frame2.!notebook"
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 152, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 288, in setup_main_ui
+    self.notebook.bind("<<NotebookTabChanged>>", self.on_tab_change)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 1451, in bind
+    return self._bind(('bind', self._w), sequence, func, add)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 1405, in _bind
+    self.tk.call(what + (sequence, cmd))
+_tkinter.TclError: bad window path name ".!frame2.!notebook"
+2025-06-12 13:35:16 - ERROR - Lỗi khi đăng nhập: bad window path name ".!frame2.!notebook"
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 152, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 288, in setup_main_ui
+    self.notebook.bind("<<NotebookTabChanged>>", self.on_tab_change)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 1451, in bind
+    return self._bind(('bind', self._w), sequence, func, add)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 1405, in _bind
+    self.tk.call(what + (sequence, cmd))
+_tkinter.TclError: bad window path name ".!frame2.!notebook"
+2025-06-12 13:38:05 - ERROR - Lỗi khi đăng nhập: bad window path name ".!frame2.!notebook"
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 152, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 288, in setup_main_ui
+    self.notebook.bind("<<NotebookTabChanged>>", self.on_tab_change)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 1451, in bind
+    return self._bind(('bind', self._w), sequence, func, add)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 1405, in _bind
+    self.tk.call(what + (sequence, cmd))
+_tkinter.TclError: bad window path name ".!frame2.!notebook"
+2025-06-12 13:46:16 - ERROR - Lỗi khởi tạo ứng dụng: I/O operation on closed file.
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 46, in __init__
+    self.auth_manager = AuthManager()
+                        ^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\auth.py", line 29, in __init__
+    print("Tài khoản root đã tồn tại trong hệ thống.")
+ValueError: I/O operation on closed file.
+2025-06-12 13:56:27 - ERROR - Lỗi khởi tạo ứng dụng: I/O operation on closed file.
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 46, in __init__
+    self.auth_manager = AuthManager()
+                        ^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\auth.py", line 29, in __init__
+    print("Tài khoản root đã tồn tại trong hệ thống.")
+ValueError: I/O operation on closed file.
+2025-06-12 13:56:31 - ERROR - Lỗi khởi tạo ứng dụng: I/O operation on closed file.
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 46, in __init__
+    self.auth_manager = AuthManager()
+                        ^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\auth.py", line 29, in __init__
+    print("Tài khoản root đã tồn tại trong hệ thống.")
+ValueError: I/O operation on closed file.
+2025-06-12 14:05:51 - ERROR - Lỗi khởi tạo ứng dụng: I/O operation on closed file.
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 46, in __init__
+    self.auth_manager = AuthManager()
+                        ^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\auth.py", line 29, in __init__
+    print("Tài khoản root đã tồn tại trong hệ thống.")
+ValueError: I/O operation on closed file.
+2025-06-12 14:05:56 - ERROR - Lỗi khởi tạo ứng dụng: I/O operation on closed file.
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 46, in __init__
+    self.auth_manager = AuthManager()
+                        ^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\auth.py", line 29, in __init__
+    print("Tài khoản root đã tồn tại trong hệ thống.")
+ValueError: I/O operation on closed file.
+2025-06-12 14:08:59 - ERROR - Lỗi khởi tạo ứng dụng: I/O operation on closed file.
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 46, in __init__
+    self.auth_manager = AuthManager()
+                        ^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\auth.py", line 29, in __init__
+    print("Tài khoản root đã tồn tại trong hệ thống.")
+ValueError: I/O operation on closed file.
+2025-06-12 14:09:04 - ERROR - Lỗi khởi tạo ứng dụng: I/O operation on closed file.
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 46, in __init__
+    self.auth_manager = AuthManager()
+                        ^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\auth.py", line 29, in __init__
+    print("Tài khoản root đã tồn tại trong hệ thống.")
+ValueError: I/O operation on closed file.
+2025-06-12 17:34:25 - ERROR - Lỗi khi đăng nhập: 'StoreManagementApp' object has no attribute 'auth'
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 154, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 284, in setup_main_ui
+    self.setup_trash_ui(trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 475, in setup_trash_ui
+    self.setup_product_trash_ui(product_trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 608, in setup_product_trash_ui
+    if self.auth.current_user['role'] in ['admin', 'root']:
+       ^^^^^^^^^
+AttributeError: 'StoreManagementApp' object has no attribute 'auth'
+2025-06-12 17:45:55 - ERROR - Lỗi khi đăng nhập: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 154, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 276, in setup_main_ui
+    self.setup_trash_ui(trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 491, in setup_trash_ui
+    self.setup_user_trash_ui(user_trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 506, in setup_user_trash_ui
+    ttk.Button(btn_frame, text="Xóa vĩnh viễn", command=self.permanently_delete_item).pack(side='left', padx=5)
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+2025-06-12 17:47:15 - ERROR - Lỗi khi đăng nhập: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 154, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 276, in setup_main_ui
+    self.setup_trash_ui(trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 491, in setup_trash_ui
+    self.setup_user_trash_ui(user_trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 506, in setup_user_trash_ui
+    ttk.Button(btn_frame, text="Xóa vĩnh viễn", command=self.permanently_delete_item).pack(side='left', padx=5)
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+2025-06-12 17:49:23 - ERROR - Lỗi khi đăng nhập: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 154, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 276, in setup_main_ui
+    self.setup_trash_ui(trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 491, in setup_trash_ui
+    self.setup_user_trash_ui(user_trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 506, in setup_user_trash_ui
+    ttk.Button(btn_frame, text="Xóa vĩnh viễn", command=self.permanently_delete_item).pack(side='left', padx=5)
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+2025-06-12 17:54:18 - ERROR - Lỗi khi đăng nhập: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 154, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 276, in setup_main_ui
+    self.setup_trash_ui(trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 491, in setup_trash_ui
+    self.setup_user_trash_ui(user_trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 506, in setup_user_trash_ui
+    ttk.Button(btn_frame, text="Xóa vĩnh viễn", command=self.permanently_delete_item).pack(side='left', padx=5)
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+2025-06-12 17:54:22 - ERROR - Lỗi khi đăng nhập: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 154, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 276, in setup_main_ui
+    self.setup_trash_ui(trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 491, in setup_trash_ui
+    self.setup_user_trash_ui(user_trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 506, in setup_user_trash_ui
+    ttk.Button(btn_frame, text="Xóa vĩnh viễn", command=self.permanently_delete_item).pack(side='left', padx=5)
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+2025-06-12 17:55:50 - ERROR - Lỗi khi đăng nhập: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 154, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 276, in setup_main_ui
+    self.setup_trash_ui(trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 491, in setup_trash_ui
+    self.setup_user_trash_ui(user_trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 506, in setup_user_trash_ui
+    ttk.Button(btn_frame, text="Xóa vĩnh viễn", command=self.permanently_delete_item).pack(side='left', padx=5)
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+2025-06-12 17:55:53 - ERROR - Lỗi khi đăng nhập: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 154, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 276, in setup_main_ui
+    self.setup_trash_ui(trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 491, in setup_trash_ui
+    self.setup_user_trash_ui(user_trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 506, in setup_user_trash_ui
+    ttk.Button(btn_frame, text="Xóa vĩnh viễn", command=self.permanently_delete_item).pack(side='left', padx=5)
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+2025-06-12 17:55:56 - ERROR - Lỗi khi đăng nhập: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 154, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 276, in setup_main_ui
+    self.setup_trash_ui(trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 491, in setup_trash_ui
+    self.setup_user_trash_ui(user_trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 506, in setup_user_trash_ui
+    ttk.Button(btn_frame, text="Xóa vĩnh viễn", command=self.permanently_delete_item).pack(side='left', padx=5)
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+2025-06-12 17:56:21 - ERROR - Lỗi khi đăng nhập: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 154, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 267, in setup_main_ui
+    self.setup_trash_ui(trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 491, in setup_trash_ui
+    self.setup_user_trash_ui(user_trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 506, in setup_user_trash_ui
+    ttk.Button(btn_frame, text="Xóa vĩnh viễn", command=self.permanently_delete_item).pack(side='left', padx=5)
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+2025-06-12 17:56:24 - ERROR - Lỗi khi đăng nhập: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 154, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 267, in setup_main_ui
+    self.setup_trash_ui(trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 491, in setup_trash_ui
+    self.setup_user_trash_ui(user_trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 506, in setup_user_trash_ui
+    ttk.Button(btn_frame, text="Xóa vĩnh viễn", command=self.permanently_delete_item).pack(side='left', padx=5)
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+2025-06-12 17:59:58 - ERROR - Lỗi khi đăng nhập: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 154, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 267, in setup_main_ui
+    self.setup_trash_ui(trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 487, in setup_trash_ui
+    self.setup_user_trash_ui(user_trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 502, in setup_user_trash_ui
+    ttk.Button(btn_frame, text="Xóa vĩnh viễn", command=self.permanently_delete_item).pack(side='left', padx=5)
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+2025-06-12 18:03:48 - ERROR - Lỗi khi đăng nhập: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 154, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 267, in setup_main_ui
+    self.setup_trash_ui(trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 487, in setup_trash_ui
+    self.setup_user_trash_ui(user_trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 502, in setup_user_trash_ui
+    ttk.Button(btn_frame, text="Xóa vĩnh viễn", command=self.permanently_delete_item).pack(side='left', padx=5)
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+2025-06-12 18:05:34 - ERROR - Lỗi khi đăng nhập: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 154, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 267, in setup_main_ui
+    self.setup_trash_ui(trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 487, in setup_trash_ui
+    self.setup_user_trash_ui(user_trash_frame)
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 502, in setup_user_trash_ui
+    ttk.Button(btn_frame, text="Xóa vĩnh viễn", command=self.permanently_delete_item).pack(side='left', padx=5)
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'StoreManagementApp' object has no attribute 'permanently_delete_item'
+2025-06-12 18:36:19 - ERROR - Lỗi khởi tạo ứng dụng: I/O operation on closed file.
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 43, in __init__
+    self.auth_manager = AuthManager()
+                        ^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\auth.py", line 29, in __init__
+    print("Tài khoản root đã tồn tại trong hệ thống.")
+ValueError: I/O operation on closed file.
+2025-06-12 19:12:15 - ERROR - Lỗi khởi tạo ứng dụng: I/O operation on closed file.
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 43, in __init__
+    self.auth_manager = AuthManager()
+                        ^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\auth.py", line 29, in __init__
+    print("Tài khoản root đã tồn tại trong hệ thống.")
+ValueError: I/O operation on closed file.
+2025-06-12 19:54:03 - ERROR - Lỗi khi đăng nhập: bad window path name ".!frame2.!notebook"
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 149, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 304, in setup_main_ui
+    self.notebook.bind("<<NotebookTabChanged>>", self.on_tab_change)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 1451, in bind
+    return self._bind(('bind', self._w), sequence, func, add)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 1405, in _bind
+    self.tk.call(what + (sequence, cmd))
+_tkinter.TclError: bad window path name ".!frame2.!notebook"
+2025-06-12 20:04:32 - ERROR - Lỗi khi đăng nhập: bad window path name ".!frame2.!notebook"
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 149, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 304, in setup_main_ui
+    self.notebook.bind("<<NotebookTabChanged>>", self.on_tab_change)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 1451, in bind
+    return self._bind(('bind', self._w), sequence, func, add)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\tkinter\__init__.py", line 1405, in _bind
+    self.tk.call(what + (sequence, cmd))
+_tkinter.TclError: bad window path name ".!frame2.!notebook"
+2025-06-12 20:11:46 - ERROR - Lỗi khi đăng nhập: 'NoneType' object is not subscriptable
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 149, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 299, in setup_main_ui
+    if self.auth_manager.current_user['role'] == 'customer':
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2025-06-12 20:22:56 - ERROR - Lỗi khi đăng nhập: 'NoneType' object is not subscriptable
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 149, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 299, in setup_main_ui
+    if self.auth_manager.current_user['role'] == 'customer':
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2025-06-12 20:30:11 - ERROR - Lỗi khi đăng nhập: 'NoneType' object is not subscriptable
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 149, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 299, in setup_main_ui
+    if self.auth_manager.current_user['role'] == 'customer':
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2025-06-12 20:35:16 - ERROR - Lỗi khi đăng nhập: 'NoneType' object is not subscriptable
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 153, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 303, in setup_main_ui
+    if self.auth_manager.current_user['role'] == 'customer':
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2025-06-12 20:42:55 - ERROR - Lỗi khi đăng nhập: 'NoneType' object is not subscriptable
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 153, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 303, in setup_main_ui
+    if self.auth_manager.current_user['role'] == 'customer':
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2025-06-12 20:43:35 - ERROR - Lỗi khi đăng nhập: 'NoneType' object is not subscriptable
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 153, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 303, in setup_main_ui
+    if self.auth_manager.current_user['role'] == 'customer':
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2025-06-12 21:03:30 - ERROR - Lỗi khi đăng nhập: 'NoneType' object is not subscriptable
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 153, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 303, in setup_main_ui
+    if self.auth_manager.current_user['role'] == 'customer':
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2025-06-12 21:07:39 - ERROR - Lỗi khi đăng nhập: 'NoneType' object is not subscriptable
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 153, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 303, in setup_main_ui
+    if self.auth_manager.current_user['role'] == 'customer':
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2025-06-12 21:11:37 - ERROR - Lỗi khi đăng nhập: 'NoneType' object is not subscriptable
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 153, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 303, in setup_main_ui
+    if self.auth_manager.current_user['role'] == 'customer':
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+2025-06-12 21:21:15 - ERROR - Lỗi khi đăng nhập: 'NoneType' object is not subscriptable
+Traceback (most recent call last):
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 153, in login
+    self.setup_main_ui() # Hiển thị giao diện chính
+    ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ASUS\OneDrive\Máy tính\sao luu2\main.py", line 303, in setup_main_ui
+    if self.auth_manager.current_user['role'] == 'customer':
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
